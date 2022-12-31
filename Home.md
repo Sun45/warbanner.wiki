@@ -24,3 +24,7 @@
 
 ![10](https://user-images.githubusercontent.com/19699598/210124330-bab60d71-5b8a-42f2-a5c4-5c2fdd7f6b75.jpg)
 ![9](https://user-images.githubusercontent.com/19699598/210124302-74216bda-58a7-48a3-8cff-f954cacf0aa2.jpg)
+
+### 4.应用升级
+点击设置页的“**应用版本**”按钮进入升级流程，如果需要自动提示应用更新把“**自动更新**”按钮设为勾选状态
+![0](https://user-images.githubusercontent.com/19699598/210125325-17f7cbcb-af49-4152-b3ff-476e65012c04.jpg)
