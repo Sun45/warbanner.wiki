@@ -6,4 +6,6 @@
 
 [菜单功能](https://github.com/Sun45/warbanner/wiki/%E8%8F%9C%E5%8D%95%E5%8A%9F%E8%83%BD)
 
+[作业查看](https://github.com/Sun45/warbanner/wiki/%E4%BD%9C%E4%B8%9A%E6%9F%A5%E7%9C%8B)
+
 [连点功能](https://github.com/Sun45/warbanner/wiki/%E8%BF%9E%E7%82%B9%E5%8A%9F%E8%83%BD)
